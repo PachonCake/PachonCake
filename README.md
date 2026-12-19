@@ -14,7 +14,7 @@
     </td>
     <td style="width: 30%; text-align: left;">
       <pre>
-<b>GoshimaKirie@ponjosoCake:~</b>
+<b>GoshimaKirie@jellyfishCake:~</b>
 -------------------------
 <b>OS</b>: Cookie Bit 🍪
 <b>Kernel</b>: 7.3.0

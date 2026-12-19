@@ -10,7 +10,7 @@
       <b>☆</b> <br><br> <b>☆</b> <br><br> <b>☆</b>
     </td>
     <td style="width: 30%; text-align: center;">
-      <img src="https://github.com/PachonCake/PachonCake/raw/main/ponjoso.png" alt="logo" width="350">
+      <img src="https://github.com/PachonCake/PachonCake/raw/main/file.png" alt="logo" width="350">
     </td>
     <td style="width: 30%; text-align: left;">
       <pre>

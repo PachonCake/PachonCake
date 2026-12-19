@@ -25,8 +25,6 @@
 <b>GPU</b>: BrainWave GTX U2086
 <b>RAM</b>: 12 ZB (plenty of cookie cache)
 <b>SSD</b>: NVCookie 210ZB
-<b>TEMPERATURE</b>: Optimal 
- (Cooled by Ice cream sandwich)
         <br>
 <img src="https://github.com/PachonCake/PachonCake/raw/main/PonjoPal.png" alt="palette" width="280px">
       </pre>

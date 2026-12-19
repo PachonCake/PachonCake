@@ -23,8 +23,7 @@
 <b>Shell</b>: zsh 5.9.2
 <b>CPU</b>: NeurAMD Ryzen R-03X
 <b>GPU</b>: BrainWave GTX U2086
-<b>RAM</b>: 12 ZB 
-   (plenty of cookie cache)
+<b>RAM</b>: 12 ZB (plenty of cookie cache)
 <b>SSD</b>: NVCookie 210ZB
 <b>TEMPERATURE</b>: Optimal 
    (Cooled by Ice cream sandwich)

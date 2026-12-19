@@ -18,16 +18,16 @@
 -------------------------
 <b>OS</b>: Cookie Bit 🍪
 <b>Kernel</b>: 7.3.0
-<b>Uptime</b>: 23y 2900h
+<b>Uptime</b>: 23y 4301h
 <b>Packages</b>: 2036 
    (marshmallow compatible)
 <b>Shell</b>: zsh 5.9.2
 <b>CPU</b>: NeurAMD Ryzen R-03X
 <b>GPU</b>: BrainWave GTX U2086
-<b>RAM</b>: 82 TB 
+<b>RAM</b>: 12 ZB 
    (plenty of cookie cache)
-<b>SSD</b>: NVCookie 21PB
-<b>Last update</b>: 21/Oct/2026 13:34
+<b>SSD</b>: NVCookie 210ZB
+<b>Last update</b>: 18/Dic/2026 22:00
 <b>TEMPERATURE</b>: Optimal 
    (Cooled by Ice cream sandwich)
         <br>
@@ -46,7 +46,7 @@
 
 ---
 <div align="center" >
-  <p>☆ Ayuda!, llamen a mi Pashomsita hermosa!!! ☆</p>
+  <p>☆ Anomalously human, perpetually curious ☆</p>
 </div>
 
 ---

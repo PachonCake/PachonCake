@@ -18,7 +18,7 @@
 -------------------------
 <b>OS</b>: Cookie Bit 🍪
 <b>Kernel</b>: 7.3.0
-<b>Uptime</b>: 23y 4301h
+<b>Uptime</b>: 23y 4302h
 <b>Packages</b>: 2036 
    (marshmallow compatible)
 <b>Shell</b>: zsh 5.9.2
@@ -27,7 +27,6 @@
 <b>RAM</b>: 12 ZB 
    (plenty of cookie cache)
 <b>SSD</b>: NVCookie 210ZB
-<b>Last update</b>: 18/Dic/2026 22:00
 <b>TEMPERATURE</b>: Optimal 
    (Cooled by Ice cream sandwich)
         <br>
@@ -50,5 +49,7 @@
 </div>
 
 ---
+<p align="right" style="color:#888; font-size: 8px;"> 
+<b>Last update</b>: 18/Dic/2026 23:30</p>
 <p align="right" style="color:#888; font-size: 8px;">
 &copy; Shun M.</p>

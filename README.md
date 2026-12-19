@@ -22,7 +22,7 @@
 <b>Packages</b>: 2036 (snackable)
 <b>Shell</b>: zsh 5.9.2
 <b>CPU</b>: NeurAMD Ryzen R-03X
-<b>GPU</b>: BrainWave GTX U2086
+<b>GPU</b>: BrainWave GTX U2102
 <b>RAM</b>: 12 ZB (plenty of cookie cache)
 <b>SSD</b>: NVCookie 210ZB
         <br>

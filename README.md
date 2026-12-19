@@ -26,7 +26,7 @@
 <b>RAM</b>: 12 ZB (plenty of cookie cache)
 <b>SSD</b>: NVCookie 210ZB
 <b>TEMPERATURE</b>: Optimal 
-   (Cooled by Ice cream sandwich)
+ (Cooled by Ice cream sandwich)
         <br>
 <img src="https://github.com/PachonCake/PachonCake/raw/main/PonjoPal.png" alt="palette" width="280px">
       </pre>
@@ -48,6 +48,6 @@
 
 ---
 <p align="right" style="color:#888; font-size: 8px;"> 
-<b>Last update</b>: 18/Dic/2026 23:30</p>
+<b>Last update</b>: 19/Dic/2026 00:00</p>
 <p align="right" style="color:#888; font-size: 8px;">
 &copy; Shun M.</p>

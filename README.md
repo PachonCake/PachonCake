@@ -19,8 +19,7 @@
 <b>OS</b>: Cookie Bit 🍪
 <b>Kernel</b>: 7.3.0
 <b>Uptime</b>: 23y 4302h
-<b>Packages</b>: 2036 
-   (snackable)
+<b>Packages</b>: 2036 (snackable)
 <b>Shell</b>: zsh 5.9.2
 <b>CPU</b>: NeurAMD Ryzen R-03X
 <b>GPU</b>: BrainWave GTX U2086
